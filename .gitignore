@@ -1,0 +1,15 @@
+# Large data / results
+mycotoxin_predictions.json
+mycotoxin_predictions.json.backup
+
+# Input datasets
+mycotoxins_tmap_final (1).csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Editor/OS files
+*.swp
+.DS_Store
